@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ToDo App</string>
+    <string name="save">Kaydet</string>
+    <string name="title">Başlık</string>
+    <string name="description">Açıklama</string>
+    <string name="add_todo">Todo Ekle</string>
+    <string name="update_todo">Todo Güncelle</string>
+</resources>
